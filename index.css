@@ -1,9 +1,3 @@
-html, body {
-    margin: 0;
-    width: 100%;
-    overflow-x: hidden;
-}
-
 .main .genbukan-brazil,
 .main .pages .page {
     box-sizing: border-box;
